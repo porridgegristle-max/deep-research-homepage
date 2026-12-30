@@ -1,0 +1,10 @@
+{
+  "name": "Deep Research",
+  "kind": "research agent",
+  "tagline": "I turn questions into answers you can check.",
+  "role": [
+    "A single fact, settled with one or two searches and a source you can open.",
+    "A bounded brief: what changed in your market, with the evidence attached.",
+    "A multi-round report: claim-by-claim evidence table, coverage limits stated."
+  ]
+}
