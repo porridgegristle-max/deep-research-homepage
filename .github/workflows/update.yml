@@ -1,6 +1,12 @@
 name: Rebuild bot homepage
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "instance/**"
+      - template.html
+      - generate.py
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:

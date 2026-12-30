@@ -8,7 +8,8 @@ No CMS, no build step beyond one Python 3 file (stdlib only).
 - `generate.py` — reads a state folder, writes `index.html`
 - `template.html` — the page design (one file, inline CSS, Google Fonts)
 - `instance/` — the demo state: `bot.json` + `notes/work-log.md` + `notes/learned.md`
-- `.github/workflows/update.yml` — optional cron rebuild + publish on GitHub Pages
+- `bot-instructions.md` — text to paste into the bot so it keeps its notes
+- `.github/workflows/update.yml` — optional automatic rebuild + publish on GitHub Pages
 - `index.html` — the page generated from `instance/`
 
 ## Run it
@@ -53,8 +54,8 @@ notes it wrote anyway, and the site is current with no one remembering to
 update it.
 
 **On GitHub Pages, no bot awake.** Push the pack to a repo, turn on Pages for
-the branch, and keep `.github/workflows/update.yml`. It runs on push and daily
-at 06:00 UTC, rebuilds `index.html` from the repo's `instance/`, commits it,
+the branch, and keep `.github/workflows/update.yml`. It runs daily at
+06:00 UTC and whenever the notes, `template.html` or `generate.py` change on `main`, rebuilds `index.html` from the repo's `instance/`, commits it,
 and Pages serves it. (Edit the cron line to change the hour.)
 
 ## Design
